@@ -1,5 +1,7 @@
 # Warmup-to-C-and-Unix-programming
+
 **reverse**
+
 Ratkaisu projektiin initial-reverse. Ohjelma tulostaa syötteen rivit käänteisessä järjestyksessä.
 
 **Käyttö**
